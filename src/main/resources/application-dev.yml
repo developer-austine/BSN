@@ -34,3 +34,6 @@ application:
     jwt:
       secret-key: 404E635266556A586E3272357538783F44284728B4B6250645367566B5970
       expiration: 86400000
+  mailing:
+    frontend:
+      activation-url: http://localhost:4200/activate-account
